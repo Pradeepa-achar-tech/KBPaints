@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the host below if you deploy to a different domain.
+Sitemap: https://www.kbpaints.com/sitemap.xml
